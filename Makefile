@@ -1,7 +1,9 @@
 CC = dmc
-CCFLAGS = -v1 -Ae
-INCLUDE = -IC:\\tools\\dm\\stlport\\stlport -IC:\\tools\\dm\\include -I.\\include -I.\\include\\glm 
+CCFLAGS = -v1
+INCLUDE = -IC:\\tools\\dm\\stlport\\stlport -IC:\\tools\\dm\\include -I.\\include 
 LIBS = .\\lib\\glfw3.lib winmm.lib wsock32.lib ws2_32.lib
+
+# -I.\\include\\glm 
 
 # SRC = unsigned
 

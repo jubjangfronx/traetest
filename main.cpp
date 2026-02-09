@@ -1,7 +1,12 @@
-// #define GLFW_DLL
-
 #include <glad/glad.h>
 #include <GLFW/glfw3.h>
+
+// #include <glm/glm.hpp>
+// #include <glm/gtc/matrix_transform.hpp>
+// #include <glm/gtc/type_ptr.hpp>
+
+// #include "TestX/test1.h"
+#include <TestX/test1.h>
 
 #include <iostream>
 
@@ -68,6 +73,17 @@ int main()
     int nrAttributes;
     glGetIntegerv(GL_MAX_VERTEX_ATTRIBS, &nrAttributes);
     std::cout << "Maximum nr of vertex attributes supported: " << nrAttributes << std::endl;
+
+
+
+    std::cout << "Test1: " << test1 << std::endl;
+    std::cout << "Testy2: " << testy2 << std::endl;
+
+
+
+
+
+
 
     // render loop
     // -----------
